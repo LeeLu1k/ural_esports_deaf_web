@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex flex-col">
+  <div id="app">
+    <header class="p-4 flex items-center">
+      <img src="logo.png" class="h-10 mr-3">
+      <h1 class="text-lg font-bold">Панель администратора</h1>
+    </header>
+
+    <main class="flex-1 p-4" id="main-content"></main>
+
+    <footer class="flex justify-around p-4 border-t border-gray-700">
+      <button onclick="navigate('dashboard')">Главная</button>
+      <button onclick="navigate('tournaments')">Турниры</button>
+      <button onclick="navigate('users')">Пользователи</button>
+      <button onclick="navigate('verification')">Верификация</button>
+    </footer>
+  </div>
+
+  <script src="telegram.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
